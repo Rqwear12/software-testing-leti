@@ -1,0 +1,7 @@
+id;diameter_cm;crust_cm;count_crust;price_eur;expected
+1;30;2;yes;10;0.0141
+2;30;2;no;10;0.0188
+3;4;2;no;10;ValueError
+4;0;0;yes;10;ValueError
+5;25;-1;yes;8;ValueError
+6;25;1;yes;-5;ValueError
